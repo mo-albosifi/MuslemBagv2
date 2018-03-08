@@ -136,3 +136,7 @@ dependencies {
     compile 'com.github.douglasjunior:android-simple-tooltip:0.2.2'
     testCompile 'junit:junit:4.12'
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
